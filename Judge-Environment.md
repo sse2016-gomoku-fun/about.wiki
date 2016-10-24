@@ -2,7 +2,7 @@
 
 CPU: Intel Xeon E5-2440 2.4GHz * 2
 
-Memory: 4.00 GB
+Memory: 2.00 GB
 
 OS: Windows 7 Service Pack 1 x64
 
