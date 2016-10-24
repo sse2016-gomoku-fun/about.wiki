@@ -6,4 +6,4 @@ Maximum Compiled Executable Size: 1 MB (You will get compiling error if your com
 
 Maximum Debug Message Size: 256 KB
 
-Minimum Submission Interval: 1 hour
+Minimum Submission Interval: 10 minutes
