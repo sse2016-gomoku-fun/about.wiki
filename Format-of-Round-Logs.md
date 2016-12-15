@@ -31,3 +31,15 @@ Indicate that the system will place a stone on the board according to brain's re
 ### action: `roundEnd`
 
 Indicate that the round is going to be ended. The stone of each row and column is shown in `board` field (`0` = no stone, `1` = challenger's stone, `2` = opponent's stone). If there are winning stones, they are shown in `winningStones` field.
+
+### action: `shutdown`
+
+The judge will be exited and the status will be reported back to the system. The status of this round is indicated by `exitCode`:
+
+- 33: Challenger win
+
+- 34: Opponent win
+
+- 35: Draw
+
+- 36: System error
